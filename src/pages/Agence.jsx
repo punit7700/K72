@@ -50,8 +50,8 @@ const Agence = () => {
 
   return (
     <div>
-      <div className='section1 relative py-1 '>
-        <div ref={imageDivRef} className='absolute lg:h-[20vw] h-[30vw] lg:w-[15vw] w-[25vw] overflow-hidden lg:rounded-3xl rounded-xl lg:top-96 -top-80 lg:left-[30vw] left-[30vw]'>
+      <div className='section1 relative py-5'>
+        <div ref={imageDivRef} className='absolute lg:h-[20vw] h-[30vw] lg:w-[15vw] w-[25vw] overflow-hidden lg:rounded-3xl rounded-xl lg:top-80 -top-80 lg:left-[30vw] left-[30vw]'>
           <img ref={imageRef} className='h-full w-full object-cover' src="https://k72.ca/images/teamMembers/Carl_480x640.jpg?w=480&h=640&fit=crop&s=f0a84706bc91a6f505e8ad35f520f0b7" alt="" />
         </div>
 

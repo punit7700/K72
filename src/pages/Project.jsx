@@ -56,7 +56,7 @@ const Project = () => {
   return (
     <div className='lg:p-4 p-2'>
       <div className='pt-[45vh] '>
-        <h1 className='font-[font2] lg:text-[9.5vw] text-9xl uppercase '>Projets</h1>
+        <h1 className='font-[font2] lg:text-[9.5vw] text-6xl uppercase '>Projets</h1>
       </div>
       <div className='-lg:mt-20 lol'>
         {projects.map(function(elem, idx) {
