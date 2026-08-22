@@ -50,8 +50,8 @@ const Agence = () => {
 
   return (
     <div>
-      <div className='section1 relative py-5'>
-        <div ref={imageDivRef} className='absolute lg:h-[20vw] h-[30vw] lg:w-[15vw] w-[25vw] overflow-hidden lg:rounded-3xl rounded-xl lg:top-80 -top-80 lg:left-[30vw] left-[30vw]'>
+      <div className='section1 relative py-1 '>
+        <div ref={imageDivRef} className='absolute lg:h-[20vw] h-[30vw] lg:w-[15vw] w-[25vw] overflow-hidden lg:rounded-3xl rounded-xl lg:top-52 -top-40 lg:left-[30vw] left-[30vw]'>
           <img ref={imageRef} className='h-full w-full object-cover' src="https://k72.ca/images/teamMembers/Carl_480x640.jpg?w=480&h=640&fit=crop&s=f0a84706bc91a6f505e8ad35f520f0b7" alt="" />
         </div>
 
@@ -60,8 +60,8 @@ const Agence = () => {
             <h1 className='text-[19vw] text-center uppercase leading-[17vw]'>Soixan7e <br />Douze</h1>
           </div>
 
-          <div className='lg:pl-[40%] lg:mt-20 mt-4 p-3'>
-            <p className='lg:text-5xl text-xl leading-tight '>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Notre curiosité nourrit notre créativité. On reste humbles et on dit aux gros egos, même le vôtre. Une marque est. Elle a des valeurs, une personnalité, une histoire. Si on oublie ça, on peut faire de bons chiffres à court terme, mais on la tue à long terme. C’est pour ça qu’on s’engage à donner de la perspective, pour bâtir des marques influentes.</p>
+          <div className='lg:pl-[40%] lg:mt-30 mt-17 p-3'>
+            <p className='lg:text-3xl text-lg leading-tight '>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Notre curiosité nourrit notre créativité. On reste humbles et on dit aux gros egos, même le vôtre. Une marque est. Elle a des valeurs, une personnalité, une histoire. Si on oublie ça, on peut faire de bons chiffres à court terme, mais on la tue à long terme. C’est pour ça qu’on s’engage à donner de la perspective, pour bâtir des marques influentes.</p>
           </div>
         </div>
       </div>
