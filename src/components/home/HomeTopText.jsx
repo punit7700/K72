@@ -7,9 +7,9 @@ const HomeTopText = () => {
             <div className='lg:text-[9vw] text-[13vw] justify-center flex items-center uppercase lg:leading-[8vw] leading-[10vw]'>
                 L'étincelle
             </div>
-            <div className='lg:text-[9vw] text-[13vw] justify-center flex items-start uppercase lg:leading-[8vw] leading-[10vw]'>
+            <div className='lg:text-[9vw] text-[13vw] justify-center flex items-start uppercase lg:leading-[10vw] leading-[18vw]'>
                 qui
-                <div className='h-[7vw] w-[14vw] rounded-[25%] -mt-0 overflow-hidden'>
+                <div className='h-[8vw] w-[16vw] rounded-[25%] lg:mt-1 mt-3 overflow-hidden'>
                     <Video />
                 </div>
                 génère
